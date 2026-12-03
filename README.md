@@ -1,4 +1,4 @@
-# 化劫成功論（DRS 428685230） / Hua jie cheng gong lun: Transcription Dataset
+# 化劫成功論(哈佛燕京圖書館 DRS 428685230,1891 年刊本)轉錄 / Hua jie cheng gong lun: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428685230，索書號 RAREB TA 1980.2 2451。內題葉並列光緒辛卯十七年與西曆一千八百九十一年，刊記為青州府救世會藏板。 [館目](https://id.lib.harvard.edu/alma/990094311760203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_428685230_%E5%8C%96%E5%8A%AB%E6%88%90%E5%8A%9F%E8%AB%96.pdf&oldid=1293876313) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428685230)
 
@@ -34,3 +34,13 @@ Both readings used the fixed source images. Claude produced the first reading fo
 曲宸宇（Chu, Chen-Yu）。2026。化劫成功論（DRS 428685230） / Hua jie cheng gong lun: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/hua-jie-cheng-gong/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24468383) · [系列 DOI](https://doi.org/10.5281/zenodo.24468382)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 32 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/hua-jie-cheng-gong/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
