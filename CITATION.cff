@@ -1,10 +1,9 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "化劫成功論(哈佛燕京圖書館 DRS 428685230,1891 年刊本)轉錄 / Hua jie cheng gong lun: Transcription",
+  "title": "化劫成功論（哈佛燕京圖書館 DRS 428685230，1891 年刊本）轉錄 / Hua jie cheng gong lun: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
-  "version": "0.2.0",
-  "date-released": "2026-11-23",
+  "version": "0.2.1",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,9 +11,9 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "url": "https://github.com/poplolioi11/hua-jie-cheng-gong/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24783259",
   "repository-code": "https://github.com/poplolioi11/hua-jie-cheng-gong",
-  "abstract": "Hua jie cheng gong lun is a Chinese Christian pamphlet issued in 1891 by the Jiushihui of Qingzhou. Its title leaf gives the Guangxu and Western dates. Zheng Yuren’s preface names the author as Xiu Yaochun (Francis Huberty James), whose own preface is signed Xiu Huayang. The body considers why preaching meets persecution, discussing hostile reception, inconsistencies between what believers say and do, and how hardship can become a reason to encourage others. It closes with assurances of peace and blessing in this world and the next. The pamphlet supports research on late Qing missionary printing and responses to local conflict in Shandong.\n\nThis dataset uses 32 fixed images from Harvard-Yenching Library DRS 428685230. The main text is transcribed from 20 pages. The AI-reviewed JSON, TXT and TEI transcription retains 39 unresolved comparison items. Full human collation is outstanding.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 32 source frames and 294 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -49,12 +48,20 @@
     "Local religious history",
     "傳教印刷"
   ],
-  "doi": "10.5281/zenodo.24468383",
-  "identifiers": [
+  "doi": "10.5281/zenodo.24783259",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24468382",
-      "description": "Zenodo series DOI for all versions"
+      "type": "data",
+      "title": "化劫成功論(DRS 428685230) / Hua jie cheng gong lun: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24468383"
     }
   ]
 }
